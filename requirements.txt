@@ -1,0 +1,22 @@
+# Data
+pandas
+numpy
+
+# Visualisation
+matplotlib
+seaborn
+
+# Statistiques & séries temporelles
+statsmodels
+prophet
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Deep Learning
+tensorflow
+
+# Notebooks
+jupyter
+ipykernel
